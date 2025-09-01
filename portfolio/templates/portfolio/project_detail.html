@@ -1,0 +1,14 @@
+{% extends 'portfolio/base.html' %}
+{% block title %}{{ object.title }}{% endblock %}
+{% block content %}
+<div class="card">
+  <img src="{{ object.image.url }}" class="card-img-top">
+  <div class="card-body">
+    <h3>{{ object.title }}</h3>
+    <p>{{ object.description }}</p>
+    {% if object.link %}
+      <a href="{{ object.link }}" target="_blank" class="btn btn-success">Visit</a>
+    {% endif %}
+  </div>
+</div>
+{% endblock %}
